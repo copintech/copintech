@@ -1,5 +1,4 @@
-[12:17, 27.12.2026] ❤️‍🩹: });
-[12:18, 27.12.2026] ❤️‍🩹: const form = document.querySelector("#contact-form");
+const form = document.querySelector("#contact-form");
 
 if (form) {
     form.addEventListener("submit", function (e) {
